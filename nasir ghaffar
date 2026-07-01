@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RESUME</title>
+</head>
+<body>
+    <table align="center" width="100%" cellspacing="0" cellpadding="5" >
+        <tr height="50">
+            <td colspan="3" style="background-color: rgb(5, 164, 154);">
+                <marquee behavior="scroll" direction="left">
+                    <font style="color: rgb(4, 5, 6);"><b>SALAM! LET'S GET ACQUAINTED</b></font>
+                </marquee>
+            </td>
+        </tr>
+
+        <tr border="1" >
+            <td align="center" style="background-color:  rgb(227, 244, 238); " colspan="3" style="border: black;">
+                <img src="WhatsApp Image 2026-06-23 at 12.37.10 AM (1)" alt="human" width="85" style="border-radius: 50%; object-fit: cover; border: 3px solid #fff;">
+            </td>
+        </tr>
+
+        <tr height="44" border="1%">
+            <td style="background-color: rgb(2, 116, 114); border: 3px solid white;">
+                <b><font style="color: rgba(249, 244, 244, 0.977);">NAME</font></b>
+            </td>
+            <td colspan="2" style="background-color: rgb(227, 244, 238); border: 3px solid white;">
+                <font color="black">nasir mirwani</font>
+            </td>
+        </tr>
+
+        <tr height="44" border="1%">
+            <td style="background-color: rgb(2, 116, 114); border: 3px solid white;">
+                <b><font style="color: rgba(249, 244, 244, 0.977);">EMAIL</font></b>
+            </td>
+            <td colspan="2" style="background-color: rgb(227, 244, 238); border: 3px solid white; ">
+                <font color="black">nasirmirwani838@gmail.com</font>
+            </td>
+        </tr>
+
+        <tr height="44" border="1% ">
+            <td style="background-color:rgb(2, 116, 114); border: 3px solid white;">
+                <b><font style="color: rgba(249, 244, 244, 0.977);" >CELL</font></b>
+            </td>
+            <td colspan="2" style="background-color: rgb(227, 244, 238); border : 3px solid white;">
+                <font color="black">03322215040</font>
+            </td>
+        </tr>
+        <tr height="44" >
+            <td colspan="3" bgcolor="#14b8a6"> <marquee behavior="scroll" direction="left"><b>ACADEMIC INFORMATION </b></marquee> </td>
+        </tr>
+        <tr height="44">
+            <td style="background-color: teal;">
+                <b><font style="color: rgba(249, 244, 244, 0.977);"><b>PROGRAM</b></font></b>
+            </td>
+            <td  style="background-color:teal; border-left: 3px solid white;">
+                <font style="color: rgba(249, 244, 244, 0.977);"> <b> SEMESTER </b></font>
+            </td>
+              <td  style="background-color: teal; border-left: 3px solid white;">
+                <font style="color: rgba(249, 244, 244, 0.977);" ><b>BATCH</b></font>
+            </td>
+        </tr>
+         <tr height="44">
+            <td style="background-color:   rgb(227, 244, 238); ">
+                <font color="black" >BS Information Technology</font>
+            </td>
+            <td  style="background-color:   rgb(227, 244, 238); border-left: 3px solid white;">
+                <font color="black">3<sup>rd</sup></font>
+            </td>
+              <td  style="background-color:  rgb(227, 244, 238); border-left: 3px solid white;">
+                <font color="black">2024</font>
+            </td>
+        </tr>
+        <tr height="44" >
+            <td colspan="3" bgcolor="#14b8a6"> <marquee behavior="scroll" direction="left"><b>SKILLED IN </b></marquee> </td>
+        </tr>
+         <tr height="44">
+            <td style="background-color:   rgb(227, 244, 238); ">
+                <font color="black" >HTML</font>
+            </td>
+            <td  style="background-color:   rgb(227, 244, 238); border-left: 3px solid white;">
+                <font color="black">PYTHON</font>
+            </td>
+              <td  style="background-color:  rgb(227, 244, 238); border-left: 3px solid white;">
+                <font color="black">JAVA</font>
+            </td>
+        </tr>
+        <tr height="44" >
+            <td  style="background-color:   rgb(227, 244, 238); border-top:  3px solid white;">
+                <font color="black" >C++</font>
+            </td>
+            <td colspan="2" style="background-color:   rgb(227, 244, 238); border:  3px solid white; ">
+                <font color="black">DSA</font>
+            </td>
+
+        </tr>
+    </table>
+</body>
+</html>
